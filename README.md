@@ -6,7 +6,7 @@
 
 `🤖 AI Explorer` &nbsp;|&nbsp; `💻 Developer` &nbsp;|&nbsp; `🧩 DSA Practitioner` &nbsp;|&nbsp; `📊 Data Enthusiast`
 
-<img src="https://komarev.com/ghpvc/?username=monikakote&label=Profile+Views&color=fe8019&style=flat-square" />
+
 
 </div>
 
@@ -35,11 +35,6 @@
 <br>
 <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 
-**AI / ML**
-<br>
-<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" />
-<img src="https://img.shields.io/badge/Scikit--learn-282828?style=for-the-badge&logo=scikitlearn&logoColor=FE8019" />
-<img src="https://img.shields.io/badge/XGBoost-282828?style=for-the-badge&logoColor=FE8019" />
 
 **Databases & Tools**
 <br>
