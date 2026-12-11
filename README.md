@@ -129,14 +129,6 @@ My goal is to combine software engineering and AI to build useful, scalable, and
 - Created Power BI dashboards to present business insights and trends.
 
 ---
-
-## 🏆 Achievements & Certifications
-
-- 🥇 **1st Place – Hackathon 2025** | Agentic SaaS Application.
-- 📜 Infosys Springboard – Data Visualization Virtual Internship.
-- 📜 AI Engineering Core Track.
-- 📜 Agile Project Management.
-
 ---
 
 ## 📈 Currently Working On
