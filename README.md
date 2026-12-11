@@ -142,20 +142,6 @@ My goal is to combine software engineering and AI to build useful, scalable, and
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=monikakote&show_icons=true&theme=gruvbox&hide_border=true" height="165" />
-
-<img src="https://github-readme-streak-stats.demolab.com/?user=monikakote&theme=gruvbox&hide_border=true" height="165" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=monikakote&theme=gruvbox&hide_border=true&bg_color=282828&color=FE8019&line=FE8019&point=FBF1C7" width="95%" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect!
 
 I'm always open to connecting with developers, collaborating on interesting projects, and exploring opportunities in Software Development, Full Stack Development, and AI/ML.
