@@ -98,18 +98,9 @@ My goal is to combine software engineering and AI to build useful, scalable, and
 
 ## 🚀 Projects
 
-### 1. Employee Management System
 
-**MERN Stack | React.js | MongoDB | Node.js | Express.js**
 
-- Developed an employee management application with employee records, attendance, task management, and leave workflows.
-- Built frontend interfaces and interactive dashboard components using React.js.
-- Worked with MongoDB schemas for structured employee-related data.
-- Implemented employee and admin-oriented workflows.
-
-🔗 [Live Demo](https://ems-12.onrender.com)
-
-### 2. BridgeCart – AI-Powered Smart Supermarket Navigation & Community Wallet Support
+### 1. BridgeCart – AI-Powered Smart Supermarket Navigation & Community Wallet Support
 
 **React.js | TypeScript | Tailwind CSS | Firebase**
 
@@ -118,6 +109,16 @@ My goal is to combine software engineering and AI to build useful, scalable, and
 - Includes product search, rack-based navigation, and AI-powered recommendation concepts.
 - Designed a community wallet support concept for eligible customers.
 - Exploring intelligent supermarket assistance and real-time navigation.
+
+### 2. Employee Management System
+
+**MERN Stack | React.js | MongoDB | Node.js | Express.js**
+
+- Developed an employee management application with employee records, attendance, task management, and leave workflows.
+- Built frontend interfaces and interactive dashboard components using React.js.
+- Worked with MongoDB schemas for structured employee-related data.
+- Implemented employee and admin-oriented workflows.
+
 
 ### 3. E-Commerce Customer Analysis
 
